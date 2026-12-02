@@ -53,6 +53,12 @@ nav a:hover {
     font-weight: 300;
     letter-spacing: 3px;
     margin-bottom: 15px;
+    color: #ffffff;
+}
+.hero-text p,
+.hero-text p a {
+    color: #ffffff;
+    text-decoration: none ;
 }
 selection {
     padding: 80px 50px;
