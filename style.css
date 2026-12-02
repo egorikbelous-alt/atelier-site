@@ -1,0 +1,120 @@
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    background-color: #f9f9f9;
+    line-height: 1.6;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+}
+.logo{
+    font-size: 24px;
+    letter-spacing: 2px;
+    border: 1px solid #ccc;
+    padding: 5px 15px;
+}
+nav a {
+    margin-left: 20px;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #666;
+}
+nav a:hover {
+    color: #000;
+}
+.hero {
+    height: 80vh;
+    background-image: url('images/hero-bg.jpg.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+.hero h1 {
+    font-size: 40px;
+    font-weight: 300;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+selection {
+    padding: 80px 50px;
+    text-align: center;
+}
+h2 {
+    font-size: 28px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+}
+.about-content {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 40px;
+max-width: 1000px;
+margin: 0 auto;
+}
+.about-images img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    margin: 5px;
+}
+.about-text {
+    text-align: left;
+    max-width: 400px;
+    font-size: 15px;
+    color: #555;
+}
+.services-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.service-item {
+    flex: 1;
+    text-align: center;
+}
+.service-item h3 {
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+.service-item p {
+    font-size: 14px;
+    color: #777;
+}
+.contact-info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    font-size: 15px;
+}
+@media (max-width: 768px) {
+    header { flex-direction:column; gap: 15px; padding: 15px; }
+    .about-content { flex-direction: column; }
+    .services-grid { flex-direction: column; gap: 40px; }
+    .hero h1 { font-size: 28 px; }
+}
+
